@@ -2,7 +2,7 @@
 
 Software engineering student at the School of Computing (RAF) in Belgrade, one exam away from graduating. I build Android apps and backend services, and I like knowing what runs underneath them: I've also written a compiler and changed an operating system kernel.
 
-🌐 **Portfolio:** [vidanstojic.me](https://vidanstojic.me) · 💼 [LinkedIn](https://www.linkedin.com/in/vidan-stoji%C4%87-57166032b/) · ✉️ vidan.stojic@gmail.com
+🌐 **Portfolio:** [vidanstojic.me](https://vidanstojic.me) · 💼 [LinkedIn](https://www.linkedin.com/in/vidan-stojic/) · ✉️ vidan.stojic@gmail.com
 
 Open to graduate and junior roles.
 
